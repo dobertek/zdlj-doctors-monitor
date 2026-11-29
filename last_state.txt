@@ -1,0 +1,4 @@
+=== ZDRAVSTVENO VARSTVO ODRASLIH ===
+[zdravstveno varstvo odraslih] V Zdravstvenem varstvu odraslih ZD Ljubljana se soočamo z znatnim pomanjkanjem specialistov družinske medicine. Število opredelitev v ZD Ljubljana se sočasno iz leta v leto povečuje, zato se v čedalje večji meri soočamo s prezasedenostjo kapacitet pri družinskih zdravnikih.
+=== ZDRAVSTVENO VARSTVO ŠOLSKIH OTROK IN MLADINE ===
+[zdravstveno varstvo šolskih otrok in mladine] Žal trenutno nobeden od zdravnikov ne more sprejemati novih pacientov.
